@@ -15,7 +15,7 @@ EOP is distributed as a compressed file containing the Java code as well as Mave
 [[eop-resources-1.2.1.tar.gz | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.2.1/resources/eop-resources-1.2.1.tar.gz]]
 
 3. Download and and save the installation shell script into your home directory:  
-[[install.sh | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/script/install.sh]]
+[[install.sh | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.2.1/resources/install.sh]]
 
 4. From your home directory, install EOP by running the script:  
  ```
