@@ -7,7 +7,13 @@ label: UNKNOWN
 T: The girl is spraying the plants with water  
 H: The boy is spraying the plants with water  
 
-whose dependency trees are depicted in Figure 1 (i.e. the T dependency tree) and Figure 2 (i.e. the H dependency tree). Applying tree edit distance on these trees produces the transformation Replacing(T:nsubj, H:nsubj), meaning that a single transformation replacing the syntactic subject of T with the syntactic subject of H is required to make T equal to H.
+whose dependency trees are depicted in Figure 1 (i.e. the T dependency tree) and Figure 2 (i.e. the H dependency tree). 
+
+<img src="http://hlt-services4.fbk.eu:8080/artifactory/repo/eop_website/images/AdArte_EX1.jpg" alt="the T dependency tree" align="left" width="10%" height="10%">
+
+<img src="http://hlt-services4.fbk.eu:8080/artifactory/repo/eop_website/images/AdArte_EX2.jpg" alt="the H dependency tree" align="left" width="10%" height="10%">
+
+Applying tree edit distance on these trees produces the transformation Replacing(T:nsubj, H:nsubj), meaning that a single transformation replacing the syntactic subject of T with the syntactic subject of H is required to make T equal to H.
 
 
 
