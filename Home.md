@@ -11,12 +11,12 @@ _New Features_:
 
 * RTE-3 data set for Bulgarian language.
 
-* Minor changes to the tracer tool
+* Minor changes to the tracer tool.
 
 
 _Bug Fixes_:  
 
-* Wrong Italian part-of-speech mapping
+* Wrong Italian part-of-speech mapping.
 
  
 
