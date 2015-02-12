@@ -20,7 +20,7 @@ EOP is distributed as a compressed file containing the Java code as well as Mave
 4. [Optional for Installing TreeTagger] Download and and save the build.xml ant file into your home directory:  
 [[build.xml | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.2.1/resources/build.xml]]
 
-4. From your home directory, install EOP by running the script:  
+4. From your home directory, install the EOP by running the script:  
  ```
  > cd ~
  > chmod 750 install.sh
