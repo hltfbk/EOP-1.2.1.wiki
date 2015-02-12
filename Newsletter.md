@@ -3,3 +3,5 @@ Hello and welcome to the preview issue of the Excitement Open Platform (EOP) new
 People can contribute to this newsletter in different ways, e.g. reporting what they use the EOP for, new available features, or the obtained results. They could also give their availability for writing and/or reviewing the newsletter.
 
 Issues:
+
+February 2015: [[Newsletter N.1][http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/Newsletter/EOP_Newsletter_February_2015.pdf]]
