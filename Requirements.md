@@ -37,7 +37,7 @@ EOP contains several components for preprocessing data and for annotating textua
 | [Java Development Kit (JDK) 1.7][java] | YES | YES |
 | [Apache Maven 3.0.x][maven]  | YES | NO |
 | [Eclipse + m2e Maven plugin (Juno or later)][eclipse] | NO | YES |
-| [ant][ant] + [treetagger][treetagger](1) | YES | YES |
+| [ant][ant] + [awk][awk] + [treetagger][treetagger](1) | YES | YES |
 | [git][git](2) | |
 
 (1) optional  
