@@ -20,5 +20,6 @@
 
 * [[How| Get Involved]]
 * [[Mailing Lists | Mailing Lists]]
+* [[Newsletter | Newsletter]]
 * [[Available Projects | Available Projects]]
 * [[Results Archive | Results Archive]]
