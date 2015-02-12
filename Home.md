@@ -1,6 +1,22 @@
 The [EXCITEMENT Open Platform](http://hltfbk.github.io/Excitement-Open-Platform/) (EOP) is a generic architecture and a comprehensive implementation for textual inference in multiple languages. The platform includes state-of-art algorithms, a large number of knowledge resources, and facilities for experimenting and testing innovative approaches. 
+  
+  
+##### Major changes of release 1.2.1 compared to the previous release 1.2.0
 
-**This documentation is for the EOP developers only**. In contrast users who want to use EOP as it is should use the documentation of the released EOP distributions that are available from: http://hltfbk.github.io/Excitement-Open-Platform/
+_New Features_:
 
-#### Release Schedule 
-EOP 1.2.1: January 2015
+* AdArte (A Transformation-Driven Approach for Recognizing Textual Entailment) is based on modelling entailment relations as a classification problem where the single T-H pairs are first represented by a sequence of edit operations (i.e., deleting, replacing and inserting pieces of text) called transformations needed to transform T into H, and then used as features to feed up a supervised learning classifier to classify the pairs as positive or negative examples.
+
+* Installation script for installing the EOP and also TreeTagger after you read and agree with its licence.
+
+* RTE-3 data set for Bulgarian language.
+
+* Minor changes to the tracer tool
+
+
+_Bug Fixes_:  
+
+* Wrong Italian part-of-speech mapping
+
+ 
+
