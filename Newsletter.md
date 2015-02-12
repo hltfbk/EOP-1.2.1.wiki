@@ -4,4 +4,4 @@ People can contribute to this newsletter in different ways, e.g. reporting what 
 
 Issues:
 
-February 2015: [[Newsletter N.1][http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/Newsletter/EOP_Newsletter_February_2015.pdf]]
+February 2015: [Newsletter N.1](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/Newsletter/EOP_Newsletter_February_2015.pdf)
