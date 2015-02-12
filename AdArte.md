@@ -2,10 +2,10 @@ AdArte (A Transformation-Driven Approach for Recognizing Textual Entailment) is 
 
 The transformations are calculated by applying tree edit distance (Tai, 1979) on the dependency trees of the T-H pairs while some Background Knowledge like WordNet, VerbOcean and Catvar is used for recognizing cases where T and H use different textual expressions (e.g., girl vs young_woman, spray vs spraying) while preserving entailment. As an example of such transformations consider that produced for the following T-H pair extracted from the SICK data set (Marelli et al, 2014b):
 
-pairId: 11858
-label: UNKNOWN
-T: The girl is spraying the plants with water
-H: The boy is spraying the plants with water
+pairId: 11858  
+label: UNKNOWN  
+T: The girl is spraying the plants with water  
+H: The boy is spraying the plants with water  
 
 whose dependency trees are depicted in Figure 1 (i.e. the T dependency tree) and Figure 2 (i.e. the H dependency tree). Applying tree edit distance on these trees produces the transformation Replacing(T:nsubj, H:nsubj), meaning that a single transformation replacing the syntactic subject of T with the syntactic subject of H is required to make T equal to H.
 
