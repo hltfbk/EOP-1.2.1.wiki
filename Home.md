@@ -11,7 +11,7 @@ _New Features_:
 
 * RTE-3 data set for Bulgarian language.
 
-* Minor changes to the tracer tool.
+* Minor changes to the visualization tool.
 
 
 _Bug Fixes_:  
