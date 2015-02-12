@@ -2,23 +2,6 @@ AdArte (A Transformation-Driven Approach for Recognizing Textual Entailment) is 
 
 The transformations are calculated by applying tree edit distance (Tai, 1979) on the dependency trees of the T-H pairs while some Background Knowledge like WordNet, VerbOcean and Catvar is used for recognizing cases where T and H use different textual expressions (e.g., girl vs young_woman, spray vs spraying) while preserving entailment. As an example of such transformations consider that produced for the following T-H pair extracted from the SICK data set (Marelli et al, 2014b):
 
-pairId: 11858  
-label: UNKNOWN  
-T: The girl is spraying the plants with water  
-H: The boy is spraying the plants with water  
-
-whose dependency trees are depicted in Figure 1 (i.e. the T dependency tree) and Figure 2 (i.e. the H dependency tree).  
-
-<img src="http://hlt-services4.fbk.eu:8080/artifactory/repo/eop_website/images/AdArte_EX1.jpg" alt="the T dependency tree" align="left" width="10%" height="10%">
-
-<img src="http://hlt-services4.fbk.eu:8080/artifactory/repo/eop_website/images/AdArte_EX2.jpg" alt="the H dependency tree" align="left" width="10%" height="10%">
-
-Applying tree edit distance on these trees produces the transformation Replacing(T:nsubj, H:nsubj), meaning that a single transformation replacing the syntactic subject of T with the syntactic subject of H is required to make T equal to H.
-
-
-
-The transformations are then used as feature for the T-H pairs classification. In this  context we adopt Weka (Hall et al, 2009), that is a collection of machine learning algorithms that allows for trying different algorithms like Random Forest and Support Vector Machines (SVM). 
-
 According to what we said above, our approach is different from other approaches based on edit distance (e.g., EDITS) that calculate threshold values best separating positive from negative examples or approaches applying the transformations derived from knowledge and linguistic resources like WordNet and Wikipedia (e.g., BIUTEE).
 
 Concerning the system performance, AdArte has been evaluated on two different data sets. The SICK data set (Marelli et al, 2014b) that was used at SemEval-2014 Task#1. The EXCITEMENT English data set is instead a new data set developed within EXCITEMENT and containing email feedbacks sent by customers of a railway company. A first comparison of this implemented approach with other existing methods shows state-of-the-art performance (Here we could put a reference to the deliverable 8.3 for the results on SICK and the work package 6 deliverable for those on The EXCITEMENT English data set).
