@@ -7,7 +7,7 @@ label: UNKNOWN
 T: The girl is spraying the plants with water  
 H: The boy is spraying the plants with water  
 
-whose dependency trees are depicted in Figure 1 (i.e. the T dependency tree) and Figure 2 (i.e. the H dependency tree). 
+whose dependency trees are depicted in Figure 1 (i.e. the T dependency tree) and Figure 2 (i.e. the H dependency tree).  
 
 <img src="http://hlt-services4.fbk.eu:8080/artifactory/repo/eop_website/images/AdArte_EX1.jpg" alt="the T dependency tree" align="left" width="10%" height="10%">
 
