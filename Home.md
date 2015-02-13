@@ -18,7 +18,7 @@ _Bug Fixes_:
 
 _Current Limitation_:  
 
-* Scorer for evaluating binary classes annotation only
+* Scorer for evaluating binary-class classification problems
 
 
 #### New available annotated Data Sets to be used with the EOP
