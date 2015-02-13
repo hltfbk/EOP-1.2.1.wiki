@@ -18,7 +18,7 @@ _Bug Fixes_:
 
 _Current Limitation_:  
 
-The Scorer does not support multi-class annotation evaluation (e.g. Entailment, Contradiction, Unknown)
+* The Scorer does not support multi-class annotation evaluation (e.g. Entailment, Contradiction, Unknown)
 
 
 _New Available Data Sets_: 
