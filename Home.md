@@ -1,7 +1,7 @@
 The [EXCITEMENT Open Platform](http://hltfbk.github.io/Excitement-Open-Platform/) (EOP) is a generic architecture and a comprehensive implementation for textual inference in multiple languages. The platform includes state-of-art algorithms, a large number of knowledge resources, and facilities for experimenting and testing innovative approaches. 
   
   
-##### Major changes of release 1.2.1 compared to the previous release 1.2.0
+#### Major changes of release 1.2.1 compared to release 1.2.0
 
 _New Features_:
 
@@ -21,7 +21,7 @@ _Current Limitation_:
 * The Scorer does not support multi-class annotation evaluation (e.g. Entailment, Contradiction, Unknown)
 
 
-_New available Data Sets to be used with the EOP_: 
+#### New available Data Sets to be used with the EOP
 
 * RTE-3 for Bulgarian language
 
