@@ -16,8 +16,12 @@ _Bug Fixes_:
 
 * Wrong Italian part-of-speech mapping.
 
+_Current Limitation_: 
+The Scorer does not support multi-class annotation evaluation (e.g. Entailment, Contradiction, Unknown)
+
 _New Available Data Sets_: 
 * RTE-3 for Bulgarian language
 * SICK (Marelli et al, 2014) is the data set that was used at SemEval-2014 for the two subtasks of (i) Relatedness (i.e., predicting the de-gree of semantic similarity between two sentences), and (ii) Entailment (i.e., detecting the entailment relation holding between two sentences). 
 * The EXCITEMENT English development data set (Kotlerman et al, for coming year 2015) contains email feedbacks sent by customers of a railway company where customers state reasons for dissatisfaction with the company.
+
 
