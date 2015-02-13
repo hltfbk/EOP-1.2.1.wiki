@@ -9,8 +9,6 @@ _New Features_:
 
 * Installation script for installing the EOP and also TreeTagger after you read and agree with its licence.
 
-* RTE-3 data set for Bulgarian language.
-
 * Minor changes to the visualization tool.
 
 
@@ -18,5 +16,8 @@ _Bug Fixes_:
 
 * Wrong Italian part-of-speech mapping.
 
- 
+_New Available Data Sets: 
+* RTE-3 for Bulgarian language
+* SICK (Marelli et al, 2014) is the data set that was used at SemEval-2014 for the two subtasks of (i) Relatedness (i.e., predicting the de-gree of semantic similarity between two sentences), and (ii) Entailment (i.e., detecting the entailment relation holding between two sentences). 
+* The EXCITEMENT English development data set (Kotlerman et al, for coming year 2015) contains email feedbacks sent by customers of a railway company where customers state reasons for dissatisfaction with the company.
 
