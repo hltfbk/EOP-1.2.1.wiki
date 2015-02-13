@@ -16,8 +16,10 @@ _Bug Fixes_:
 
 * Wrong Italian part-of-speech mapping.
 
-_Current Limitation_: 
+_Current Limitation_:  
+
 The Scorer does not support multi-class annotation evaluation (e.g. Entailment, Contradiction, Unknown)
+
 
 _New Available Data Sets_: 
 * RTE-3 for Bulgarian language
