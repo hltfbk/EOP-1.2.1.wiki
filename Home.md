@@ -18,7 +18,7 @@ _Bug Fixes_:
 
 _Current Limitation_:  
 
-* The Scorer does not support multi-class annotation evaluation (e.g. Entailment, Contradiction, Unknown)
+* Scorer for evaluating binary classes annotation only
 
 
 #### New available annotated Data Sets to be used with the EOP
