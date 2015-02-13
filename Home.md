@@ -21,7 +21,7 @@ _Current Limitation_:
 * The Scorer does not support multi-class annotation evaluation (e.g. Entailment, Contradiction, Unknown)
 
 
-_New Available Data Sets_: 
+_New available Data Sets to be used with the EOP_: 
 
 * RTE-3 for Bulgarian language
 
