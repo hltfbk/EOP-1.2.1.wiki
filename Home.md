@@ -18,12 +18,12 @@ _Bug Fixes_:
 
 _Current Limitation_:  
 
-* Scorer for evaluating binary-class classification problems only
+* Scorer for evaluating binary-class classification problems only.
 
 
 #### New available annotated Data Sets to be used with the EOP
 
-* RTE-3 for Bulgarian language
+* RTE-3 for Bulgarian language.
 
 * SICK (Marelli et al, 2014) is the data set that was used at SemEval-2014 for the two subtasks of (i) Relatedness (i.e., predicting the de-gree of semantic similarity between two sentences), and (ii) Entailment (i.e., detecting the entailment relation holding between two sentences). 
 
