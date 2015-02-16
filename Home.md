@@ -16,7 +16,7 @@ _Bug Fixes_:
 
 * Wrong Italian part-of-speech mapping.
 
-_Current Limitation_:  
+_Known Bugs and Limitations_:  
 
 * Scorer for evaluating binary-class classification problems only.
 
