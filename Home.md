@@ -22,7 +22,7 @@ _Known Bugs and Limitations_:
 * Scorer for evaluating binary-class classification problems only.
 
 
-#### New available annotated Data Sets to be used with the EOP
+#### New available annotated Data Sets for the EOP
 
 * RTE-3 for Bulgarian language.
 
