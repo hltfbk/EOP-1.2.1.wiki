@@ -22,7 +22,7 @@ _Known Bugs and Limitations_:
 
 #### New available annotated Data Sets for the EOP
 
-* RTE-3 for Bulgarian language.
+* RTE-3 for Bulgarian language (thanks to Iliana Simova)
 
 * SICK (Marelli et al, 2014) is the data set that was used at SemEval-2014 for the two subtasks of (i) Relatedness (i.e., predicting the degree of semantic similarity between two sentences), and (ii) Entailment (i.e., detecting the entailment relation holding between two sentences). 
 
