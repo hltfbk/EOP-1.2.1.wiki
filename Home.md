@@ -9,12 +9,12 @@ _New Features_:
 
 * Installation script for installing the EOP and also TreeTagger after you read and agree with its licence.
 
-* Minor changes to the visualization tool and EOPRunner
-
 
 _Bug Fixes_:  
 
 * Wrong Italian part-of-speech mapping.
+
+* Minor changes to the visualization tool
 
 
 _Known Bugs and Limitations_:  
