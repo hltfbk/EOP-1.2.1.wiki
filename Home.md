@@ -14,8 +14,6 @@ _Bug Fixes_:
 
 * Wrong Italian part-of-speech mapping.
 
-* Minor changes to the visualization tool.
-
 
 _Known Bugs and Limitations_:  
 
