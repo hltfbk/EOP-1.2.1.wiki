@@ -9,7 +9,7 @@ _New Features_:
 
 * Installation script for installing the EOP and also TreeTagger after you read and agree with its licence.
 
-* Minor changes to the visualization tool and EOPRunner for using the EOP via CLI
+* Minor changes to the visualization tool and EOPRunner
 
 
 _Bug Fixes_:  
