@@ -21,3 +21,9 @@ There are  a number of annotated data sets you can use with the EOP. Some of the
 and the  SemEval 2012 STS MSR-Video Description data set. [download](http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/data-sets/SICK.zip)
 
 **The EXCITEMENT  data sets** (Kotlerman et al, forthcoming) contain negative feedbacks from customers where they state reasons for dissatisfaction with a given company. The data sets are available for English and Italian. For each language, the release is composed of 4 data sets, structured along the two orthogonal dimensions of balanced-unbalanced and mixed-pure. Balanced-unbalanced refers to the fact that the data set contains a comparable number of positive and negative examples (balanced) or not (unbalanced), while mixed-pure regards the possibility to have the T-H pairs of a specific topic equally distributed between training and test set (mixed) or only in train or in test (i.e., pure). The link to the data sets will be available in days.
+
+#### Third-party Data Sets distributed with the EOP
+
+* RTE-3 for English, German, and Italian
+* RTE-3 for Bulgarian (
+ 
