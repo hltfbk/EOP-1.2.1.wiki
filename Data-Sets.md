@@ -24,6 +24,5 @@ and the  SemEval 2012 STS MSR-Video Description data set. [download](http://hlt-
 
 #### Third-party Data Sets distributed with the EOP
 
-* RTE-3 for German, and Italian
 * RTE-3 for Bulgarian (thanks to Iliana Simova and the BulTreeBank team)
  
