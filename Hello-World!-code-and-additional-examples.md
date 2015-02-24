@@ -20,7 +20,7 @@ With EOP we provide some examples that you can try to become more confident with
   * Move into the home directory of your project (e.g. myProject) e.g.  
     ``` 
     > cd ~/programs/myProject/
-    ```
+    ```  
   * Create the new directory treetagger, i.e.  
     ```
     > mkdir -p src/scripts/treetagger/
