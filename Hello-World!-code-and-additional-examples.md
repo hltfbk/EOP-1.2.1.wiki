@@ -23,7 +23,7 @@ With EOP we provide some examples that you can try to become more confident with
     ```
   * Create the new directory treetagger, i.e.  
     ```
-    > mkdir -p src/scripts/treetagger/  
+    > mkdir -p src/scripts/treetagger/
     ```
   * Go into the new directory, i.e.  
     ```
@@ -35,7 +35,7 @@ With EOP we provide some examples that you can try to become more confident with
     ```
   * Run the installation script by calling ANT build tool, i.e.  
     ```
-    > ant local-maven 
+    > ant local-maven
     ```
 
 5. Import the Maven project into Eclipse
