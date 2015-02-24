@@ -24,11 +24,11 @@ With EOP we provide some examples that you can try to become more confident with
   * Create the new directory treetagger, i.e.  
     ```
     > mkdir -p src/scripts/treetagger/
-    ```
+    ```  
   * Go into the new directory, i.e.  
     ```
     > cd src/scripts/treetagger/
-    ```
+    ```  
   * Copy the build.xml file into the current directory, e.g.  
     ```
     > cp /home/user_name/Downloads/build.xml ./
