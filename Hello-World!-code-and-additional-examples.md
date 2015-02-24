@@ -13,7 +13,14 @@ With EOP we provide some examples that you can try to become more confident with
  > tar -xvzf myProject-EOPv1.2.1.tar.gz
  ```
 
-4. Install TreeTagger
+4. Download [[eop-resources-1.2.1.tar.gz | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.2.1/resources/eop-resources-1.2.1.tar.gz]] containing the needed resources (e.g. configuration files, data sets, WordNet) and save it into your home directory.
+
+5. Unzip the file
+ ```
+ > tar -xvzf eop-resources-1.2.1.tar.gz
+ ```
+
+6. Install TreeTagger
 
   * Download the [[build.xml | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.2.1/resources/build.xml]] build.xml file.
 
@@ -42,11 +49,11 @@ With EOP we provide some examples that you can try to become more confident with
     > ant local-maven
     ```
 
-5. Import the Maven project into Eclipse
+7. Import the Maven project into Eclipse
 
  Maven projects can be imported using File → Import → Maven → Existing Maven Projects
 
-6. Run one of the examples in the project (e.g. Hello World!)
+8. Run one of the examples in the project (e.g. Hello World!)
 
  * Check the method main in the code and set the value of the reported variable so that they correspond
 to the path where EOP has been installed.
