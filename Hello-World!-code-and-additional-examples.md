@@ -18,10 +18,9 @@ With EOP we provide some examples that you can try to become more confident with
   * Download the [[build.xml | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.2.1/resources/build.xml]] build.xml file.
 
   * Move into the home directory of your project (e.g. myProject) e.g.
-  ``` 
-  > cd ~/programs/myProject/
-  ```
-
+    ``` 
+    > cd ~/programs/myProject/
+    ```
   * Create the new directory treetagger, i.e.
   ```
   > mkdir -p src/scripts/treetagger/
