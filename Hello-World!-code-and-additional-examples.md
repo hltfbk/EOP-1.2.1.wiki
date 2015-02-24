@@ -31,10 +31,12 @@ With EOP we provide some examples that you can try to become more confident with
     ```
     > cd src/scripts/treetagger/
     ```
+
   * Copy the build.xml file into the current directory, e.g.
     ```
     > cp /home/user_name/Downloads/build.xml ./
     ```
+
   * Run the installation script by calling ANT build tool, i.e.
     ```
     > ant local-maven
