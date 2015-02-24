@@ -56,7 +56,7 @@ With EOP we provide some examples that you can try to become more confident with
 8. Run one of the examples in the project (e.g. Hello World!)
 
  * Check the method main in the code and set the value of the reported variable so that they correspond
-to the path where EOP has been installed.
+to the path where the EOP file of the resources is, e.g. /home/user_name/eop-resources-1.2.1/
 
  * Right click on HelloWorld.java in myProject/src/main/java and the Run As → Java Application
 
