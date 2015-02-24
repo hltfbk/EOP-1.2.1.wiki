@@ -13,11 +13,40 @@ With EOP we provide some examples that you can try to become more confident with
  > tar -xvzf myProject-EOPv1.2.1.tar.gz
  ```
 
-4. Import the Maven project into Eclipse
+4. Install TreeTagger
+
+* Download the [[build.xml | http://hlt-services4.fbk.eu:8080/artifactory/repo/eu/excitementproject/eop-resources/EOP1.2.1/resources/build.xml]] build.xml file.
+
+* Move into the home directory of your project (e.g. myProject) e.g.
+  ``` 
+  > cd ~/programs/myProject/
+  ```
+
+* Create the new directory treetagger, i.e.
+  ```
+  > mkdir -p src/scripts/treetagger/
+  ```
+
+* Go into the new directory, i.e.
+  ```
+  > cd src/scripts/treetagger/
+  ```
+
+* Copy the build.xml file into the current directory, e.g.
+  ```
+  > cp /home/user_name/Downloads/build.xml ./
+  ```
+
+* Run the installation script by calling ANT build tool, i.e. 
+  ```
+  > ant local-maven 
+
+
+5. Import the Maven project into Eclipse
 
  Maven projects can be imported using File → Import → Maven → Existing Maven Projects
 
-5. Run one of the examples in the project (e.g. Hello World!)
+6. Run one of the examples in the project (e.g. Hello World!)
 
  * Check the method main in the code and set the value of the reported variable so that they correspond
 to the path where EOP has been installed.
