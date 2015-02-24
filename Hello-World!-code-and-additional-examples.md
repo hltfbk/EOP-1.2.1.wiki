@@ -22,24 +22,21 @@ With EOP we provide some examples that you can try to become more confident with
     > cd ~/programs/myProject/
     ```
   * Create the new directory treetagger, i.e.
-  ```
-  > mkdir -p src/scripts/treetagger/
-  ```
-
+    ```
+    > mkdir -p src/scripts/treetagger/
+    ```
   * Go into the new directory, i.e.
-  ```
-  > cd src/scripts/treetagger/
-  ```
-
+    ```
+    > cd src/scripts/treetagger/
+    ```
   * Copy the build.xml file into the current directory, e.g.
-  ```
-  > cp /home/user_name/Downloads/build.xml ./
-  ```
-
+    ```
+    > cp /home/user_name/Downloads/build.xml ./
+    ```
   * Run the installation script by calling ANT build tool, i.e. 
-  ```
-  > ant local-maven 
-  ```
+    ```
+    > ant local-maven 
+    ```
 
 5. Import the Maven project into Eclipse
 
