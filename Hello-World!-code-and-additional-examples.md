@@ -21,10 +21,12 @@ With EOP we provide some examples that you can try to become more confident with
     ```
     > cd ~/programs/myProject/
     ```
+
   * Create the new directory treetagger, i.e.
     ```
     > mkdir -p src/scripts/treetagger/
     ```
+
   * Go into the new directory, i.e.
     ```
     > cd src/scripts/treetagger/
