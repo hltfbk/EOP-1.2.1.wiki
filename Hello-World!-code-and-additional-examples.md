@@ -40,7 +40,7 @@ With EOP we provide some examples that you can try to become more confident with
 * Run the installation script by calling ANT build tool, i.e. 
   ```
   > ant local-maven 
-
+  ```
 
 5. Import the Maven project into Eclipse
 
