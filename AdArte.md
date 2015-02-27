@@ -3,11 +3,10 @@ AdArte (A Transformation-Driven Approach for Recognizing Textual Entailment) is 
 
 A complete documentation of AdArte EDA will be available in days.
 
-Known Bugs and Limitations:
+**Known Bugs and Limitations:**
 
-* Based on a alignment component that has been deprecated
-* Some dependencies version in the project pom.xml file are wrong (1.2.0 instead of 1.2.1) and have to substituted with the following ones:
-
+* Based on a alignment component that has been deprecated  
+* Some dependencies version in the project pom.xml file are wrong (1.2.0 instead of 1.2.1) and have to substituted with the following ones:  
 ```
 <dependency>
   	<groupId>eu.excitementproject</groupId>
