@@ -9,23 +9,23 @@ A complete documentation of AdArte EDA will be available in days.
 * Some dependencies version in the project pom.xml file are wrong (1.2.0 instead of 1.2.1) and have to substituted with the following ones:  
 ```
 <dependency>
-  	<groupId>eu.excitementproject</groupId>
-    	<artifactId>common</artifactId>
-    	<version>1.2.1</version>
+  <groupId>eu.excitementproject</groupId>
+  <artifactId>common</artifactId>
+  <version>1.2.1</version>
 </dependency>
 <dependency>
-  	<groupId>eu.excitementproject</groupId>
-    	<artifactId>lap</artifactId>
-    	<version>1.2.1</version>
+  <groupId>eu.excitementproject</groupId>
+  <artifactId>lap</artifactId>
+  <version>1.2.1</version>
 </dependency>
 <dependency>
-  	<groupId>eu.excitementproject</groupId>
-    	<artifactId>distsim</artifactId>
-    	<version>1.2.1</version>
+  <groupId>eu.excitementproject</groupId>
+  <artifactId>distsim</artifactId>
+  <version>1.2.1</version>
 </dependency>
 <dependency>
-  	<groupId>eu.excitementproject</groupId>
-    	<artifactId>core</artifactId>
-    	<version>1.2.1</version>
+  <groupId>eu.excitementproject</groupId>
+  <artifactId>core</artifactId>
+  <version>1.2.1</version>
 </dependency>
 ```
