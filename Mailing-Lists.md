@@ -23,3 +23,4 @@ This list is for development discussions like current issues and patch suggestio
 Subscribe by sending an e-mail to: [eop-dev+subscribe@googlegroups.com](mailto:eop-dev+subscribe@googlegroups.com)  
 To un-subscribe send an e-mail to: [eop-dev+unsubscribe@googlegroups.com](mailto:eop-dev+unsubscribe@googlegroups.com)
 
+Visit this group at: https://groups.google.com/forum/#!forum/eop-dev
