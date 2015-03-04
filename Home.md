@@ -18,7 +18,7 @@ _Bug Fixes_:
 _Known Bugs and Limitations_:  
 
 * Scorer for evaluating binary-class classification problems only.
-* Some dependencies version in the adarte project file are wrong (1.2.0 instead of 1.2.1)
+* Some dependencies version in the adarte project file are wrong (1.2.0 instead of 1.2.1). See how to solve it: https://github.com/hltfbk/EOP-1.2.1/wiki/AdArte
 
 
 #### New available annotated Data Sets for the EOP
