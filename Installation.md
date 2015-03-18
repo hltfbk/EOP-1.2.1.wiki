@@ -49,20 +49,6 @@ EOP is also distributed via the EOP maven artifactory repository and the maven a
 </dependencies>
 ```
 
-Repositories exist as a place to collect and store artifacts. Whenever a project has a dependency upon an artifact, Maven will first attempt to use a local copy of the specified artifact. If that artifact does not exist in the local repository, it will then attempt to download from a remote repository. The repository elements within a POM specify those alternate repositories to search. To use EOP this repository has to be put in the pom.xml file of your project to:
-
-```
-<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
-  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-  xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
-                      http://maven.apache.org/xsd/settings-1.0.0.xsd">
-  <localRepository>/YOUR_HOME_DIRECTORY/.m2/repository</localRepository>
-  <interactiveMode>true</interactiveMode>
-  <usePluginRegistry>false</usePluginRegistry>
-  <offline>false</offline>
-</settings>
-```
-
 Resources like WordNet and Wikipedia as well as the configuration files of the platform and the pre-trained models are distributed in a separated archive file that has to be download and unpack before using it:
 
 * Download the archive file of the resources:  
