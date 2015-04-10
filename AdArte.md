@@ -5,7 +5,6 @@ A complete documentation of AdArte EDA will be available in days.
 
 **Known Bugs and Limitations:**
 
-* Based on a alignment component that has been deprecated  
 * Some dependencies version in the adarte project file are wrong (1.2.0 instead of 1.2.1) and have to substituted with the following ones:  
 ```
 <dependency>
