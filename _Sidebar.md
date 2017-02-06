@@ -1,6 +1,6 @@
 #### Documentation
 
-* [[Licence | Platform license]]
+* [[License | Platform license]]
 * [[Requirements | Requirements]]
 * [[Installation | Installation]]
 * [[Quick Start | quick start]]
